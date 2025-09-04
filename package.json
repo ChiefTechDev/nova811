@@ -1,0 +1,19 @@
+{
+  "name": "nova811",
+  "private": true,
+  "scripts": {
+    "install:all": "npm i && npm -w server i && npm -w web i",
+    "dev": "concurrently -n SERVER,WEB -c green,blue \"npm -w server run start:dev\" \"npm -w web run dev\"",
+    "lint": "npm -w server run lint && npm -w web run lint",
+    "build": "npm -w server run build && npm -w web run build",
+    "start": "concurrently -n SERVER,WEB -c green,blue \"npm -w server run start:prod\" \"npm -w web start\"",
+    "seed": "npm -w server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ]
+}

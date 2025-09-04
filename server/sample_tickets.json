@@ -1,0 +1,22 @@
+[
+  {
+    "ticketNumber": "811-0001",
+    "organization": "ACME Drilling",
+    "status": "Open",
+    "createdAt": "2025-09-01T10:00:00.000Z",
+    "expiresAt": "2025-09-10T10:00:00.000Z",
+    "location": "123 Elm St, Denver, CO",
+    "notes": "Locate before trenching.",
+    "ownerEmail": "contractor@nova811.test"
+  },
+  {
+    "ticketNumber": "811-0002",
+    "organization": "ACME Drilling",
+    "status": "Open",
+    "createdAt": "2025-09-02T09:30:00.000Z",
+    "expiresAt": "2025-09-06T09:30:00.000Z",
+    "location": "456 Pine Ave, Aurora, CO",
+    "notes": "Priority job.",
+    "ownerEmail": "contractor@nova811.test"
+  }
+]
